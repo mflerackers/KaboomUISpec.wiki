@@ -51,22 +51,22 @@ enum LayoutType {
 
 function layout(type:LayoutType, { padding:number|Vec2 = 0, spacing:number|Vec2 = 0, columns:number = 2, maxWidth:number = Infinity } = {})
 ```
-# Row
+## Row
 Lays its children out in a row. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
 function addRow(padding:number|Vec2, spacing:number)
 ```
-# Column
+## Column
 Lays its children out in a column. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
 function addColumn(padding:number|Vec2, spacing:number)
 ```
-# Grid
+## Grid
 Lays its children out in a grid. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A grid lays out controls horizontally until it reaches the set amount of columns, then it starts a new row beneath. Controls are aligned to the column they belong to. The height of a row is determined by the control with the largest height.
 ```js
 function addGrid(padding:number|Vec2, spacing:number|Vec2, columns:number)
 ```
-# Flex
+## Flex
 Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A flex layout lays out controls horizontally until it reaches the set maxWidth, then it starts a new row beneath. The height of a row is determined by the control with the largest height.
 ```js
 function addFlex(padding:number|Vec2, spacing:number|Vec2, maxWidth:number)
