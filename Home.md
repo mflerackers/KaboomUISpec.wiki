@@ -48,7 +48,7 @@ function addRadioButton(label, group, {position:Vec2=vec2()}={})
 * checked: Fired when the control is checked or unchecked.
 
 # Layout
-A layout assigns positions to controls, as well as any other entity which has both width and height (like a sprite for example), according to the chosen layout algorithm.
+A layout assigns positions to controls, as well as any other entity which has both width and height (like a sprite or text for example), according to the chosen layout algorithm.
 Layouts are internally implemented using a Layout component which implements all individual layouts. This is because it makes sure that only one such component can be added.
 ```ts
 enum LayoutType {
