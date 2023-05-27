@@ -1,7 +1,7 @@
 [Sample implementation](https://kaboomui.mflerackers.repl.co/)
 
 # TODO
-* Visuals. Currently addButton will add an entity with a control component of type button and a rect with as children a sprite and a text. Different games will need a different look. While it is possible to just use the control component and implement your own addButton function, there might be a cleaner way. An example would be to have a theme object consisting of methods which return a list of components forming the visual entity. The theme would be passed as an optional parameter to addButton.
+* Visuals. Currently addButton will add an entity with a control component of type button and a rect with as children a sprite and a text. Different games will need a different look. While it is possible to just use the control component and implement your own addButton function, there might be a cleaner way. An example would be to have a theme object consisting of methods which return a list of components forming the visual entity. The theme would be passed as an optional parameter to addButton. See the discussion for themes.
 * Additional layout algorithms. Allow a Custom type as well as a function parameter which does the specific custom layout.
 * GroupBox. Drawing a border and a label with an optional control to collapse/expand the group.
 * Recursion. Have a layout set width and height of itself after laying out its children. This way it can be inserted inside another layout entity. For example a column of group boxes.
