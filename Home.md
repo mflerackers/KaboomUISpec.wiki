@@ -2,6 +2,9 @@
 
 # Controls
 Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
+```
+function control(type:string, {group:string, checked:boolean} = {})
+```
 ## Common
 ### Tags
 * focus: Only one entity can have this tag. Obtained by being clicked or activated in tab order.
