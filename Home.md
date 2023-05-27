@@ -32,14 +32,14 @@ function addCheckBox(label, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the checkbox is checked.
-# RadioButton
+## RadioButton
 ```js
 function addRadioButton(label, group, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
 
-## Layout
+# Layout
 Layouts are internally implemented using a Layout component which implements all individual layouts. This is because it makes sure that only one such component can be added.
 ```ts
 enum LayoutType {
