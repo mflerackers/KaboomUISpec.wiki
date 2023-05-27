@@ -1,6 +1,7 @@
 [Sample implementation](https://kaboomui.mflerackers.repl.co/)
 
 # Controls
+Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
 ## Common
 ### Tags
 * focus: Only one entity can have this tag. Obtained by being clicked or activated in tab order.
@@ -30,6 +31,7 @@ addRadioButton(label, group, {position})
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
 
 ## Layout
+Layouts are internally implemented using a Layout component which implements all individual layouts. This is because it makes sure that only one such component can be added.
 # Row
 Lays its children out in a row. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
