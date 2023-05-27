@@ -13,7 +13,7 @@ addCheckBox(label, {position})
 ```
 Components
 * checked: Present if the checkbox is checked.
-RadioButton
+# RadioButton
 ```js
 addRadioButton(label, group, {position})
 ```
