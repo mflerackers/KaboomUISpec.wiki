@@ -2,8 +2,14 @@
 
 # Controls
 Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
-```js
-function control(type:string, {group:string, checked:boolean} = {})
+```ts
+enum ControlType {
+  Button,
+  CheckBox,
+  Radiobutton
+}
+
+function control(type:ControlType, {group:string, checked:boolean} = {})
 ```
 ## Common
 ### Tags
