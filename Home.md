@@ -20,12 +20,13 @@ addButton(label, {position})
 ```js
 addCheckBox(label, {position})
 ```
-Components
+### Tags
 * checked: Present if the checkbox is checked.
 # RadioButton
 ```js
 addRadioButton(label, group, {position})
 ```
+### Tags
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
 
 ## Layout
