@@ -1,5 +1,8 @@
 [Sample implementation](https://kaboomui.mflerackers.repl.co/)
 
+# TODO
+* Visuals. Currently addButton will add an entity with a control component of type button and a rect with as children a sprite and a text. Different games will need a different look. While it is possible to just use the control component and implement your own addButton function, there might be a cleaner way. An example would be to have a theme object consisting of methods which return a list of components forming the visual entity.
+
 # Controls
 Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
 ```ts
