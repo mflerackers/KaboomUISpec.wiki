@@ -11,8 +11,7 @@ const theme = {
       {
         add() {
           this.add([
-            sprite(button skin)
-            text(label)
+            sprite(button skin, { width:size.x, height:size.y }),
           ]
           this.onPressed(()=>{switch sprite})
           this.onReleased(()=>{switch sprite})
