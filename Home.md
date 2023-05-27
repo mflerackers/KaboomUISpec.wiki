@@ -38,12 +38,12 @@ Lays its children out in a column. At the start and end, padding pixels are adde
 addColumn(padding:number|vec2, spacing:number)
 ```
 # Grid
-Lays its children out in a grid. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
+Lays its children out in a grid. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A grid lays out controls horizontally until it reaches the set amount of columns, then it starts a new row beneath. Controls are aligned to the column they belong to. The height of a row is determined by the control with the largest height.
 ```js
-addColumn(padding:number|vec2, spacing:number|vec2)
+addGrid(padding:number|vec2, spacing:number|vec2, columns:number)
 ```
 # Flex
-Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
+Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A flex layout lays out controls horizontally until it reaches the set maxWidth, then it starts a new row beneath. The height of a row is determined by the control with the largest height.
 ```js
-addColumn(padding:number|vec2, spacing:number|vec2)
+addColumn(padding:number|vec2, spacing:number|vec2, maxWidth:number)
 ```
