@@ -2,7 +2,7 @@
 
 # Controls
 Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
-```
+```js
 function control(type:string, {group:string, checked:boolean} = {})
 ```
 ## Common
@@ -18,17 +18,17 @@ function control(type:string, {group:string, checked:boolean} = {})
 * action: Fired when the control is clicked or activated using the enter key while it has the focus.
 ## Button
 ```js
-addButton(label, {position})
+function addButton(label, {position:vec2}={})
 ```
 ## CheckBox
 ```js
-addCheckBox(label, {position})
+function addCheckBox(label, {position:vec2}={})
 ```
 ### Tags
 * checked: Present if the checkbox is checked.
 # RadioButton
 ```js
-addRadioButton(label, group, {position})
+function addRadioButton(label, group, {position:vec2}={})
 ```
 ### Tags
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
@@ -38,20 +38,20 @@ Layouts are internally implemented using a Layout component which implements all
 # Row
 Lays its children out in a row. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
-addRow(padding:number|vec2, spacing:number)
+function addRow(padding:number|vec2, spacing:number)
 ```
 # Column
 Lays its children out in a column. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
-addColumn(padding:number|vec2, spacing:number)
+function addColumn(padding:number|vec2, spacing:number)
 ```
 # Grid
 Lays its children out in a grid. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A grid lays out controls horizontally until it reaches the set amount of columns, then it starts a new row beneath. Controls are aligned to the column they belong to. The height of a row is determined by the control with the largest height.
 ```js
-addGrid(padding:number|vec2, spacing:number|vec2, columns:number)
+function addGrid(padding:number|vec2, spacing:number|vec2, columns:number)
 ```
 # Flex
 Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A flex layout lays out controls horizontally until it reaches the set maxWidth, then it starts a new row beneath. The height of a row is determined by the control with the largest height.
 ```js
-addColumn(padding:number|vec2, spacing:number|vec2, maxWidth:number)
+function addFlex(padding:number|vec2, spacing:number|vec2, maxWidth:number)
 ```
