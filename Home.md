@@ -24,7 +24,7 @@ addRadioButton(label, group, {position})
 Lays its children out in a row.
 # Column
 Lays its children out in a column.
-Grid
+# Grid
 Lays its children out in a grid.
-Flex
+# Flex
 Lays its children out to fit within a certain width.
