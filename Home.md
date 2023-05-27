@@ -41,23 +41,33 @@ function addRadioButton(label, group, {position:Vec2=vec2()}={})
 
 ## Layout
 Layouts are internally implemented using a Layout component which implements all individual layouts. This is because it makes sure that only one such component can be added.
+```ts
+enum LayoutType {
+  Row,
+  Column,
+  Grid,
+  Flex
+}
+
+function layout(type:LayoutType, { padding:number|Vec2 = 0, spacing:number|Vec2 = 0, columns:number = 2, maxWidth:number = Infinity } = {})
+```
 # Row
 Lays its children out in a row. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
-function addRow(padding:number|vec2, spacing:number)
+function addRow(padding:number|Vec2, spacing:number)
 ```
 # Column
 Lays its children out in a column. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
-function addColumn(padding:number|vec2, spacing:number)
+function addColumn(padding:number|Vec2, spacing:number)
 ```
 # Grid
 Lays its children out in a grid. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A grid lays out controls horizontally until it reaches the set amount of columns, then it starts a new row beneath. Controls are aligned to the column they belong to. The height of a row is determined by the control with the largest height.
 ```js
-function addGrid(padding:number|vec2, spacing:number|vec2, columns:number)
+function addGrid(padding:number|Vec2, spacing:number|Vec2, columns:number)
 ```
 # Flex
 Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added. A flex layout lays out controls horizontally until it reaches the set maxWidth, then it starts a new row beneath. The height of a row is determined by the control with the largest height.
 ```js
-function addFlex(padding:number|vec2, spacing:number|vec2, maxWidth:number)
+function addFlex(padding:number|Vec2, spacing:number|Vec2, maxWidth:number)
 ```
