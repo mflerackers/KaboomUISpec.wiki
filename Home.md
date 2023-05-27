@@ -36,7 +36,7 @@ Lays its children out in a grid. At the start and end, padding pixels are added.
 ```js
 addColumn(padding:number|vec2, spacing:number|vec2)
 ```
-# Flex. 
+# Flex
 Lays its children out to fit within a certain width. At the start and end, padding pixels are added. Between controls, spacing pixels are added.
 ```js
 addColumn(padding:number|vec2, spacing:number|vec2)
