@@ -5,6 +5,7 @@
 * Additional layout algorithms. Allow a Custom type as well as a function parameter which does the specific custom layout.
 * GroupBox. Drawing a border and a label with an optional control to collapse/expand the group.
 * Recursion. Have a layout set width and height of itself after laying out its children. This way it can be inserted inside another layout entity. For example a column of group boxes.
+* Bidirectional negotiation. Using min/max/preferred sizes.
 
 # Controls
 Controls are internally implemented using a Control component which implements all individual controls. This is because it makes sure that only one such component can be added.
