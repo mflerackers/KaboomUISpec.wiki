@@ -1,9 +1,15 @@
 # Controls
 ## Common
-Tags
+### Tags
 * focus: Only one entity can have this tag. Obtained by being clicked or activated in tab order.
 * canfocus: Entities with this tag can be focused in tab order.
 * pressed: When the mouse is being held down on the control, or the enter key is held down and this control has the focus tag.
+### Triggers
+* pressed
+* released
+* focus
+* blur
+* action
 ## Button
 ```js
 addButton(label, {position})
