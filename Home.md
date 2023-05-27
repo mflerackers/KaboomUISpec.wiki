@@ -9,7 +9,7 @@ enum ControlType {
   Radiobutton
 }
 
-function control(type:ControlType, {group:string, checked:boolean} = {})
+function control(type:ControlType, {group:string="", checked:boolean=false} = {})
 ```
 ## Common
 ### Tags
