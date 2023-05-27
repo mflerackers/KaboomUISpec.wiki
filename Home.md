@@ -36,12 +36,16 @@ function addCheckBox(label, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the checkbox is checked.
+### Triggers
+* checked: Fired when the control is checked or unchecked.
 ## RadioButton
 ```js
 function addRadioButton(label, group, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
+### Triggers
+* checked: Fired when the control is checked or unchecked.
 
 # Layout
 A layout assigns positions to controls, as well as any other entity which has both width and height (like a sprite for example), according to the chosen layout algorithm.
