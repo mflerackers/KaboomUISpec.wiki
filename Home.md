@@ -24,17 +24,17 @@ function control(type:ControlType, {group:string="", checked:boolean=false} = {}
 * action: Fired when the control is clicked or activated using the enter key while it has the focus.
 ## Button
 ```js
-function addButton(label, {position:vec2}={})
+function addButton(label, {position:Vec2=vec2()}={})
 ```
 ## CheckBox
 ```js
-function addCheckBox(label, {position:vec2}={})
+function addCheckBox(label, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the checkbox is checked.
 # RadioButton
 ```js
-function addRadioButton(label, group, {position:vec2}={})
+function addRadioButton(label, group, {position:Vec2=vec2()}={})
 ```
 ### Tags
 * checked: Present if the radiobutton is checked. Exclusive, only one radiobutton in the group can have this component.
