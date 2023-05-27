@@ -5,11 +5,11 @@
 * canfocus: Entities with this tag can be focused in tab order.
 * pressed: When the mouse is being held down on the control, or the enter key is held down and this control has the focus tag.
 ### Triggers
-* pressed
-* released
-* focus
-* blur
-* action
+* pressed: Fired when the control is pressed.
+* released: Fired when the control is released.
+* focus: Fired when the control receives the focus.
+* blur: Fired when the control loses the focus.
+* action: Fired when the control is clicked or activated using the enter key while it has the focus.
 ## Button
 ```js
 addButton(label, {position})
